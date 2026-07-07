@@ -25,6 +25,8 @@
                     colors: {
                         uablue: '#1d355b',
                         uagold: '#c89d49',
+                        uacoral: '#e07a5f', // Color complementario cálido
+                        uateal: '#2a9d8f',  // Color complementario fresco
                     },
                     fontFamily: {
                         sans: ['Open Sans', 'sans-serif'],
@@ -63,13 +65,13 @@
 <body class="font-sans text-gray-800 bg-gray-50 flex flex-col min-h-screen overflow-x-hidden">
 
     <!-- Barra de Navegación -->
-    <nav class="bg-uablue text-white sticky top-0 z-50 shadow-lg">
+    <nav class="bg-white text-uablue sticky top-0 z-50 shadow-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <!-- Logo con imagen -->
                 <div class="flex-shrink-0 flex items-center cursor-pointer">
                     <!-- Imagen de logo con dimensiones especificadas -->
-                    <img src="logo.png" alt="Logo Universidad Iberoamericano" width="219" height="70" class="h-[70px] w-auto object-contain" onerror="this.onerror=null; this.outerHTML='<div class=\'flex items-center\'><i class=\'fa-solid fa-building-columns text-uagold text-3xl mr-3\'></i><span class=\'font-heading font-bold text-xl md:text-2xl uppercase tracking-wider\'>Univ. Iberoamericano</span></div>';">
+                    <img src="logo.png" alt="Logo Universidad Iberoamericano" width="219" height="70" class="h-[70px] w-auto object-contain" onerror="this.onerror=null; this.outerHTML='<div class=\'flex items-center\'><i class=\'fa-solid fa-building-columns text-uagold text-3xl mr-3\'></i><span class=\'font-heading font-bold text-xl md:text-2xl uppercase tracking-wider text-uablue\'>Univ. Iberoamericano</span></div>';">
                 </div>
                 
                 <!-- Menú Desktop -->
@@ -85,7 +87,7 @@
 
                 <!-- Botón Menú Móvil -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-white hover:text-uagold focus:outline-none">
+                    <button id="mobile-menu-btn" class="text-uablue hover:text-uagold focus:outline-none">
                         <i class="fa-solid fa-bars text-2xl"></i>
                     </button>
                 </div>
@@ -93,11 +95,11 @@
         </div>
 
         <!-- Menú Móvil Desplegable -->
-        <div id="mobile-menu" class="hidden md:hidden bg-uablue pb-4 px-4 shadow-inner">
-            <a href="#inicio" class="block py-2 font-semibold hover-gold-text">Inicio</a>
-            <a href="#nosotros" class="block py-2 font-semibold hover-gold-text">Nosotros</a>
-            <a href="#oferta" class="block py-2 font-semibold hover-gold-text">Oferta Académica</a>
-            <a href="#vida" class="block py-2 font-semibold hover-gold-text">Vida Estudiantil</a>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-50 pb-4 px-4 shadow-inner border-b border-gray-200">
+            <a href="#inicio" class="block py-2 font-semibold text-uablue hover-gold-text">Inicio</a>
+            <a href="#nosotros" class="block py-2 font-semibold text-uablue hover-gold-text">Nosotros</a>
+            <a href="#oferta" class="block py-2 font-semibold text-uablue hover-gold-text">Oferta Académica</a>
+            <a href="#vida" class="block py-2 font-semibold text-uablue hover-gold-text">Vida Estudiantil</a>
             <a href="#contacto" class="block py-3 mt-2 text-center btn-gold font-heading font-bold rounded-md">
                 Admisiones
             </a>
@@ -146,31 +148,31 @@
                             <i class="fa-solid fa-check text-uagold mr-3 text-xl"></i> Modelo educativo vanguardista.
                         </li>
                         <li class="flex items-center text-gray-700">
-                            <i class="fa-solid fa-check text-uagold mr-3 text-xl"></i> Red de contactos internacionales.
+                            <i class="fa-solid fa-check text-uacoral mr-3 text-xl"></i> Red de contactos internacionales.
                         </li>
                         <li class="flex items-center text-gray-700">
-                            <i class="fa-solid fa-check text-uagold mr-3 text-xl"></i> Instalaciones de primer nivel.
+                            <i class="fa-solid fa-check text-uateal mr-3 text-xl"></i> Instalaciones de primer nivel.
                         </li>
                     </ul>
                 </div>
                 <div class="grid grid-cols-2 gap-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
-                    <div class="bg-gray-50 p-6 rounded-lg text-center border-b-4 border-uablue shadow-sm hover:-translate-y-1 transition-transform">
-                        <i class="fa-solid fa-user-graduate text-4xl text-uagold mb-4"></i>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center border-b-4 border-uacoral shadow-sm hover:-translate-y-1 transition-transform">
+                        <i class="fa-solid fa-user-graduate text-4xl text-uacoral mb-4"></i>
                         <h3 class="font-heading text-3xl font-bold text-uablue">15k+</h3>
                         <p class="text-gray-500 font-semibold">Alumnos activos</p>
                     </div>
                     <div class="bg-gray-50 p-6 rounded-lg text-center border-b-4 border-uagold shadow-sm hover:-translate-y-1 transition-transform">
-                        <i class="fa-solid fa-book-open text-4xl text-uablue mb-4"></i>
+                        <i class="fa-solid fa-book-open text-4xl text-uagold mb-4"></i>
                         <h3 class="font-heading text-3xl font-bold text-uablue">45+</h3>
                         <p class="text-gray-500 font-semibold">Programas Académicos</p>
                     </div>
-                    <div class="bg-gray-50 p-6 rounded-lg text-center border-b-4 border-uagold shadow-sm hover:-translate-y-1 transition-transform">
-                        <i class="fa-solid fa-globe text-4xl text-uablue mb-4"></i>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center border-b-4 border-uateal shadow-sm hover:-translate-y-1 transition-transform">
+                        <i class="fa-solid fa-globe text-4xl text-uateal mb-4"></i>
                         <h3 class="font-heading text-3xl font-bold text-uablue">120</h3>
                         <p class="text-gray-500 font-semibold">Convenios Globales</p>
                     </div>
                     <div class="bg-gray-50 p-6 rounded-lg text-center border-b-4 border-uablue shadow-sm hover:-translate-y-1 transition-transform">
-                        <i class="fa-solid fa-award text-4xl text-uagold mb-4"></i>
+                        <i class="fa-solid fa-award text-4xl text-uablue mb-4"></i>
                         <h3 class="font-heading text-3xl font-bold text-uablue">98%</h3>
                         <p class="text-gray-500 font-semibold">Empleabilidad</p>
                     </div>
@@ -193,7 +195,7 @@
             <!-- Grid de Facultades -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Tarjeta 1 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group border-t-4 border-uacoral" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
                     <div class="h-48 overflow-hidden relative">
                         <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?q=80&w=1000&auto=format&fit=crop" alt="Ingeniería y Tecnología" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-uablue/80 to-transparent"></div>
@@ -201,14 +203,14 @@
                     </div>
                     <div class="p-6">
                         <p class="text-gray-600 mb-4 text-sm">Programas enfocados en innovación, robótica, sistemas computacionales y desarrollo sustentable industrial.</p>
-                        <a href="#" class="text-uablue font-bold hover:text-uagold transition-colors text-sm uppercase tracking-wider flex items-center">
+                        <a href="#" class="text-uacoral font-bold hover:text-uagold transition-colors text-sm uppercase tracking-wider flex items-center">
                             Ver carreras <i class="fa-solid fa-arrow-right ml-2"></i>
                         </a>
                     </div>
                 </div>
 
                 <!-- Tarjeta 2 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group border-t-4 border-uagold" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
                     <div class="h-48 overflow-hidden relative">
                         <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1000&auto=format&fit=crop" alt="Negocios y Economía" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-uablue/80 to-transparent"></div>
@@ -216,14 +218,14 @@
                     </div>
                     <div class="p-6">
                         <p class="text-gray-600 mb-4 text-sm">Formamos emprendedores y líderes corporativos con una profunda visión estratégica y analítica global.</p>
-                        <a href="#" class="text-uablue font-bold hover:text-uagold transition-colors text-sm uppercase tracking-wider flex items-center">
+                        <a href="#" class="text-uagold font-bold hover:text-uablue transition-colors text-sm uppercase tracking-wider flex items-center">
                             Ver carreras <i class="fa-solid fa-arrow-right ml-2"></i>
                         </a>
                     </div>
                 </div>
 
                 <!-- Tarjeta 3 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow group border-t-4 border-uateal" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
                     <div class="h-48 overflow-hidden relative">
                         <img src="https://images.unsplash.com/photo-1576091160550-2173ff94c31e?q=80&w=1000&auto=format&fit=crop" alt="Ciencias de la Salud" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-uablue/80 to-transparent"></div>
@@ -231,7 +233,7 @@
                     </div>
                     <div class="p-6">
                         <p class="text-gray-600 mb-4 text-sm">Medicina, enfermería, y psicología humana. Aportando al bienestar integral de la sociedad con ética.</p>
-                        <a href="#" class="text-uablue font-bold hover:text-uagold transition-colors text-sm uppercase tracking-wider flex items-center">
+                        <a href="#" class="text-uateal font-bold hover:text-uagold transition-colors text-sm uppercase tracking-wider flex items-center">
                             Ver carreras <i class="fa-solid fa-arrow-right ml-2"></i>
                         </a>
                     </div>
